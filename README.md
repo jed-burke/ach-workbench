@@ -2,7 +2,9 @@
 
 A single-file, browser-based tool for **Analysis of Competing Hypotheses** (ACH), the structured analytic technique developed by Richards J. Heuer Jr. Score each piece of evidence against every hypothesis; the hypothesis with the least weighted inconsistency survives.
 
-No install, no build step, no server. Open `index.html` in a browser and start working.
+**Try it:** https://jed-burke.github.io/ach-workbench/
+
+No install, no build step, no server. Use the link above, or download `index.html` and open it in a browser.
 
 ## What it does
 
